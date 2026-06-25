@@ -1,0 +1,1 @@
+To show why we use git status
